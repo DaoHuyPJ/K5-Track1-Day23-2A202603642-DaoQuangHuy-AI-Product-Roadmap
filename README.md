@@ -102,13 +102,13 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Nhóm: <!-- Điền: tên hoặc số nhóm -->
-- Thành viên nhóm: <!-- Điền: chỉ họ tên, cách nhau bằng dấu ;. Làm một mình thì ghi tên mình -->
-- Repo làm chung của nhóm: <!-- Điền: link repo nhóm commit cuối buổi, hoặc ghi "làm một mình" -->
-- Sản phẩm AI của nhóm: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Đào Quang Huy
+- Mã học viên: 2A202603642
+- Lớp: H201 · Track 1 · Product Manager
+- Nhóm: HaiConVit
+- Thành viên nhóm: Đào Quang Huy; Vũ Văn Chủ
+- Repo làm chung của nhóm: https://github.com/DaoHuyPJ/K5-Track1-Day23-2A202603642-DaoQuangHuy-AI-Product-Roadmap
+- Sản phẩm AI của nhóm: Trợ lý AI đọc tin nhắn đặt vé xe khách liên tỉnh (Zalo, Facebook) cho phòng vé của nhà xe nhỏ và vừa: trích 7 trường đặt vé, hỏi lại đúng phần còn thiếu, không đoán thay khách (tiếp nối sản phẩm ở [Lab Day 21](https://github.com/DaoHuyPJ/K5-Track1-Day21-2A202603642-DaoQuangHuy)).
 
 | Nhiệm vụ | File |
 |---|---|
